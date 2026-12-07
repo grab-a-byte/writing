@@ -19,7 +19,7 @@
   - [Job Loss](./september-2026/job-loss.md)
   - [Bad News Dialog](./september-2026/bad-news-dialog.md)
   - [Battling with Conscience](./september-2026/battling-with-conscience.md)
-
+  - [Own Worst Enemy](./september-2026/own-worst-enemy.md)
 
 All of these are in the format of
 
